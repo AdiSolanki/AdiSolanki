@@ -25,43 +25,40 @@
 
 <h2 align="center">⚡ About Me</h2>
 
-```java
-public class Aditya {
 
-    String name = "Aditya Prakash";
-    String username = "AdiSolanki";
-    String education = "B.Tech CSE";
-    String university = "Gurukul Kangri University";
-    String location = "India";
+<h2 align="center">👋 Hi, I'm Aditya Prakash</h2>
 
-    String[] interests = {
-        "Software Development",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Data Structures & Algorithms",
-        "Full Stack Development"
-    };
+<h3 align="center">
+  Software Developer | Computer Science Engineer | Tech Enthusiast
+</h3>
 
-    String currentFocus =
-        "Becoming a better Software Engineer";
+<p align="center">
+  <i>Building ideas into reality through code, creativity and continuous learning.</i>
+</p>
 
-    void sayHello() {
-        System.out.println(
-            "Let's build something amazing!"
-        );
-    }
-}
-```
-
-- 🎓 Final-year Computer Science Engineering student.
-- 💻 Interested in software and full-stack development.
-- ☕ Working with Java and Python.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Improving Data Structures and Algorithms.
-- 🚀 Building practical projects and real-world applications.
-- 🌱 Always learning and improving.
+<p align="center">
+  🎓 B.Tech Computer Science Engineering  
+  <br/>
+  💻 Java | Python | React | Node.js  
+  <br/>
+  🤖 Artificial Intelligence & Machine Learning  
+  <br/>
+  🚀 Building PathPilot and ThreatLens
+</p>
 
 ---
+
+### ⚡ About Me
+
+Hello! I'm **Aditya Prakash**, a Computer Science Engineering student passionate about software development and emerging technologies.
+
+- 💻 Interested in Full Stack Development.
+- ☕ Working with Java and Python.
+- 🧠 Practising Data Structures and Algorithms.
+- 🤖 Exploring AI and Machine Learning.
+- 🚀 Building practical software projects.
+- 🌱 Continuously learning and improving my skills.
+
 
 <h2 align="center">🛠️ Tech Arsenal</h2>
 
