@@ -1,18 +1,18 @@
 
 <div align="center">
 
-<img src="github-profile-banner.png" width="100%" alt="Aditya Developer Banner"/>
+<img src="github-profile-banner.png" width="100%" alt="AdiSolanki Developer Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Aditya+Prakash+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;Java+%7C+React+%7C+Node.js;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=800&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Aditya+Prakash+%F0%9F%91%8B;Software+Developer+%F0%9F%92%BB;Java+%7C+React+%7C+Node.js;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=AdiSolanki&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=AdiSolanki&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
 
 <a href="https://github.com/AdiSolanki?tab=followers">
-<img src="https://img.shields.io/github/followers/AdiSolanki?label=Followers&style=for-the-badge&color=2563EB&logo=github"/>
+<img src="https://img.shields.io/github/followers/AdiSolanki?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB"/>
 </a>
 
 <a href="https://github.com/AdiSolanki?tab=repositories">
@@ -23,7 +23,7 @@
 
 ---
 
-## ⚡ About Me
+<h2 align="center">⚡ About Me</h2>
 
 ```java
 public class Aditya {
@@ -42,170 +42,205 @@ public class Aditya {
         "Full Stack Development"
     };
 
-    String currentFocus = "Becoming a better Software Engineer";
+    String currentFocus =
+        "Becoming a better Software Engineer";
 
     void sayHello() {
-        System.out.println("Let's build something amazing!");
+        System.out.println(
+            "Let's build something amazing!"
+        );
     }
 }
 ```
 
 - 🎓 Final-year Computer Science Engineering student.
-- 💻 Interested in building real-world software solutions.
-- ☕ Learning and developing with Java and modern technologies.
-- 🤖 Exploring AI and Machine Learning.
-- 🧠 Working to improve problem-solving and DSA.
-- 🚀 Building projects and continuously improving.
+- 💻 Interested in software and full-stack development.
+- ☕ Working with Java and Python.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🧠 Improving Data Structures and Algorithms.
+- 🚀 Building practical projects and real-world applications.
+- 🌱 Always learning and improving.
 
 ---
 
-## 🧰 Tech Arsenal
+<h2 align="center">🛠️ Tech Arsenal</h2>
 
 <div align="center">
 
-### Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js&theme=dark" />
 
-### Frontend
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
+**Frontend Development**
 
-### Backend & Database
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
+<br/><br/>
 
-### Tools & Platforms
+**Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+
+<br/><br/>
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
+
+<h3>1. 🚀 PathPilot — AI-Driven Placement Preparation Platform</h3>
 
 <div align="center">
 
 <a href="https://github.com/AdiSolanki/PathPilot">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AdiSolanki&repo=PathPilot&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AdiSolanki&repo=PathPilot&theme=tokyonight&hide_border=true" alt="PathPilot Repository"/>
 </a>
 
 </div>
 
-<details>
-<summary><b>🚀 PathPilot — AI-Driven Placement Preparation Platform</b></summary>
-
 An intelligent placement preparation platform designed to help students prepare for job opportunities.
 
-**Features:**
-- Resume analysis and ATS scoring.
-- Job matching and eligibility checking.
-- Skill gap identification.
-- Personalized learning roadmaps.
-- Interview preparation.
+**Key Features**
 
-**Technology:** React, Node.js, Express, MongoDB and AI APIs.
+- 📄 Resume analysis and ATS scoring.
+- 🎯 Job matching and eligibility checking.
+- 📊 Skill gap identification.
+- 🗺️ Personalized learning roadmaps.
+- 🎤 Interview preparation.
 
-[Explore PathPilot](https://github.com/AdiSolanki/PathPilot)
+**Technology Stack:** React, Node.js, Express, MongoDB.
 
-</details>
+<p align="right">
+<a href="https://github.com/AdiSolanki/PathPilot">View Project →</a>
+</p>
 
 <details>
-<summary><b>🛡️ ThreatLens — Cybersecurity Vulnerability Dashboard</b></summary>
+<summary><b>Explore PathPilot features</b></summary>
 
-A vulnerability monitoring dashboard designed to track known security threats.
-
-**Features:**
-- CISA Known Exploited Vulnerabilities integration.
-- NVD CVE data integration.
-- Vulnerability monitoring.
-- Real-time updates using WebSockets.
-- Interactive charts using Recharts.
-
-**Technology:** React, Node.js, Express, WebSocket and Recharts.
-
-[Explore my repositories](https://github.com/AdiSolanki?tab=repositories)
+- Resume-based analysis.
+- Job role matching.
+- Eligibility checking.
+- Persistent learning progress.
+- Personalized preparation experience.
 
 </details>
 
 ---
 
-## 📊 GitHub Analytics
+<h3>2. 🛡️ ThreatLens — Cybersecurity Vulnerability Dashboard</h3>
+
+A cybersecurity dashboard designed to monitor vulnerabilities and analyze security threats.
+
+**Key Features**
+
+- 🔐 CISA Known Exploited Vulnerabilities integration.
+- 🛡️ NVD CVE data integration.
+- 📡 Real-time updates using WebSockets.
+- 📊 Interactive charts using Recharts.
+- 🔎 Vulnerability monitoring.
+
+**Technology Stack:** React, Node.js, Express, WebSocket, Recharts.
+
+<p align="right">
+<a href="https://github.com/AdiSolanki?tab=repositories">Explore Repositories →</a>
+</p>
+
+---
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdiSolanki&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdiSolanki&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdiSolanki&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdiSolanki&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=AdiSolanki&theme=tokyonight&hide_border=true&background=0D1117"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=AdiSolanki&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdiSolanki&bg_color=0d1117&color=8b5cf6&line=3b82f6&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AdiSolanki&bg_color=0d1117&color=8b5cf6&line=3b82f6&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AdiSolanki/AdiSolanki/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/AdiSolanki/AdiSolanki/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+<h2 align="center">🏆 GitHub Highlights</h2>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AdiSolanki&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%"/>
+<a href="https://github.com/AdiSolanki?tab=followers">
+<img src="https://img.shields.io/github/followers/AdiSolanki?style=for-the-badge&logo=github&label=FOLLOWERS&color=7C3AED"/>
+</a>
+
+<a href="https://github.com/AdiSolanki?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-2563EB?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/AdiSolanki/PathPilot">
+<img src="https://img.shields.io/github/last-commit/AdiSolanki/PathPilot?style=for-the-badge&logo=git&label=PATHPILOT%20LAST%20COMMIT&color=7C3AED"/>
+</a>
 
 </div>
 
 ---
 
-## 🎯 Current Mission
+<h2 align="center">🎯 Current Mission</h2>
 
-- [ ] Master DSA using Java.
+- [ ] Master Data Structures and Algorithms using Java.
 - [ ] Strengthen Full Stack Development.
-- [ ] Learn AI and ML fundamentals.
-- [ ] Improve Core CS concepts.
+- [ ] Learn AI and Machine Learning fundamentals.
+- [ ] Improve Core Computer Science concepts.
 - [ ] Build production-ready applications.
 - [ ] Become a skilled Software Development Engineer.
 
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
 
 <a href="https://github.com/AdiSolanki">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/adityaprakash02/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Dream+Big+%F0%9F%9A%80;Code+Hard+%F0%9F%92%BB;Stay+Consistent+%F0%9F%94%A5;Never+Stop+Learning+%E2%9C%A8" alt="Closing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Dream+Big+%F0%9F%9A%80;Code+Hard+%F0%9F%92%BB;Stay+Consistent+%F0%9F%94%A5;Never+Stop+Learning+%E2%9C%A8" alt="Closing Animation"/>
 
-### ⭐ Thanks for visiting my profile!
+<br/><br/>
 
-**If you like my work, consider following me!**
+**⭐ Thanks for visiting my GitHub profile!**
+
+*Building today. Innovating tomorrow.*
 
 </div>
